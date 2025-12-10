@@ -1,0 +1,19 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover;
+    height: 300px;
+}
+
+/* Form */
+#kursusForm input, #kursusForm select, #kursusForm textarea {
+    border-radius: 8px;
+}
+
+button {
+    border-radius: 8px;
+}
